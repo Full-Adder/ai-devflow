@@ -1,5 +1,7 @@
 # devflow
 
+[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
+
 把「AI 辅助开发全流程」从一篇文档，变成一套**能跑**的东西：脚手架 + 16 阶段提示词 + 状态机 + 门禁 + 签核 + 变更控制。
 
 ## 为什么不是「一个超长提示词」
@@ -294,5 +296,3 @@ python3 -m unittest discover -s tests -v
 - **DeepSeek** — AI 编程助手（DeepSeek Harness），参与需求梳理、流程设计、代码实现、测试与文档编写。
 
 完整列表见 [CONTRIBUTORS.md](CONTRIBUTORS.md)。
-
-[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
