@@ -287,3 +287,12 @@ python3 -m unittest discover -s tests -v
 - 原文评审提示词里「禁止创建物理外键」是项目特有约束，硬编码在提示词里换项目就会失效；改为 --constraints 注入，并同步到 AGENTS.md 与各阶段提示词。
 - 原文各处用 XXXX、云枢智学 混着写，已全部占位符化。
 - 原文只到「开发实现」，现已补齐联调、测试、验收、上线、复盘，并把「开发」的假门禁改为独立的开发完成说明。
+
+## 贡献者
+
+- **Full-Adder** — 项目发起人与维护者。
+- **DeepSeek** — AI 编程助手（DeepSeek Harness），参与需求梳理、流程设计、代码实现、测试与文档编写。
+
+完整列表见 [CONTRIBUTORS.md](CONTRIBUTORS.md)。
+
+[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
